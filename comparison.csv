@@ -1,0 +1,4 @@
+model,cv_f1,cv_roc_auc,precision,recall,f1,roc_auc,churners_caught,false_alarms
+Logistic regression,0.62,0.777,0.587,0.755,0.661,0.801,37,26
+Decision tree,0.52,0.693,0.486,0.714,0.579,0.712,35,37
+Random forest,0.571,0.735,0.55,0.673,0.606,0.776,33,27
